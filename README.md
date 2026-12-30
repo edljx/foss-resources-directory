@@ -614,6 +614,11 @@ A comprehensive directory of **websites, platforms, and resources** dedicated to
 - Filter by open source, free, etc.
 - **Website:** https://alternativeto.net/
 
+#### Altworthy
+- Open source alternatives to Big Tech apps, grouped by task
+- Check software licences and see who owns each product
+- **Website:** https://altworthy.com/open-source-alternatives
+
 #### OpenAlternative ⭐
 - Open source alternatives to popular tools
 - Curated directory
